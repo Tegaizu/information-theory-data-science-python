@@ -1,0 +1,8 @@
+Entropy = 1.9907269475168268 bits
+Joint entropy H(X,Y) = 1.8464393446710154 bits
+H(X|Y) = 0.8754887502163471 bits
+I(X;Y) = 0.005802149014345722 bits
+KL(P||Q) = 0.7369655941662061 bits
+KL(P||Q) = 0.5000000000000001 nats
+KL divergence = 0.1353605156578264 nats
+KL divergence closed-form = 0.13536051565782636 nats

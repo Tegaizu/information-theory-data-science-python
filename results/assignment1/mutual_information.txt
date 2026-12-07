@@ -1,0 +1,9 @@
+I(sepal length (cm); sepal width (cm)) = 0.1294 bits
+I(sepal length (cm); petal length (cm)) = 0.9583 bits
+I(sepal length (cm); petal width (cm)) = 0.5995 bits
+I(sepal width (cm); petal length (cm)) = 0.3536 bits
+I(sepal width (cm); petal width (cm)) = 0.2162 bits
+I(petal length (cm); petal width (cm)) = 1.1363 bits
+
+Pair with largest mutual information:
+petal length (cm) and petal width (cm) with MI = 1.1363 bits

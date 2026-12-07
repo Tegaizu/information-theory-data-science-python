@@ -1,0 +1,5 @@
+sepal length (cm): 1.8143 bits
+sepal width (cm): 1.1624 bits
+petal length (cm): 2.5119 bits
+petal width (cm): 1.5497 bits
+Joint Entropy of full Iris dataset = 4.415977554977735 bits

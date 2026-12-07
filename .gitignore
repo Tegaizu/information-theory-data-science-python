@@ -1,0 +1,50 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files
+tempCodeRunnerFile.py
+*.tmp
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Archives
+*.zip
+*.rar
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Testing and build files
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Locally downloaded datasets
+Assignment2/wine+quality/
+# Locally downloaded datasets
+02_bayesian_classification/wine+quality/
+
+# Accidental temporary output
+requirements-lock.txtpython
+
+# Temporary Code Runner scripts
+tempCodeRunnerFile.py

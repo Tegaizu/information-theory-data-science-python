@@ -1,0 +1,12 @@
+Label entropy H(C): 0.952635
+
+Initialization: kmeans++, G=2, runs=20
+
+MEAN   centroid -> Mean TCE = 0.436513, Std = 0.010834, example sizes=[380, 189]
+MEDIAN centroid -> Mean TCE = 0.387146, Std = 0.003124, example sizes=[362, 207]
+MODE   centroid -> Mean TCE = 0.523786, Std = 0.193460, example sizes=[366, 203]  (mode uses discretized X)
+
+Best method by mean TCE: MEDIAN (Mean TCE=0.387146)
+Relative impurity reduction vs H(C): 59.36%
+
+Tip: Try changing granularity (e.g., 1.0, 2.0, 3.0) for MODE, and try init='random' to see sensitivity to initialization.

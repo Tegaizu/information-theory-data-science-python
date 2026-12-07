@@ -1,0 +1,21 @@
+
+Multivariate KDE Bayes:
+bandwidth=0.2: 0.575 ± 0.006
+bandwidth=0.4: 0.604 ± 0.009
+bandwidth=0.6: 0.605 ± 0.009
+bandwidth=0.8: 0.576 ± 0.010
+bandwidth=1.0: 0.552 ± 0.007
+
+Naive Bayes (KDE):
+bandwidth=0.4: 0.488 ± 0.009
+bandwidth=0.6: 0.492 ± 0.008
+bandwidth=0.8: 0.497 ± 0.008
+bandwidth=1.0: 0.502 ± 0.006
+bandwidth=1.2: 0.505 ± 0.006
+
+Gaussian Naive Bayes:
+reg=1e-06: 0.444 ± 0.013
+reg=1e-05: 0.444 ± 0.013
+reg=0.0001: 0.444 ± 0.013
+reg=0.001: 0.444 ± 0.013
+reg=0.01: 0.445 ± 0.013

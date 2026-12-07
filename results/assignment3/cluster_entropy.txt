@@ -1,0 +1,3 @@
+Cluster sizes: [380, 189]
+Total Cluster Entropy: 0.4341406793295837
+Label entropy H(C): 0.9526351224018599
